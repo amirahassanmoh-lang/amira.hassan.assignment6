@@ -1,0 +1,602 @@
+ul{
+    list-style: none;
+
+}
+a{
+    color: inherit;
+    text-decoration: none;
+}
+h1,h2,h3,h4,h5,h6{
+    font-family: "Days One", sans-serif;
+}
+p,span,button,a,li,label,input,textarea,select,option{
+    font-family: "Chakra Petch", sans-serif;
+}
+.min-color{
+    color: #cbfe1c;
+}
+.fs-20{
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+.cursor-p{
+    cursor:pointer;
+}
+/*.......... navbar............... */
+.nav-link{
+    color: inherit;
+}
+.nav-link:hover{
+    color: #cbfe1c;
+}
+.navbar-nav .nav-link.active{
+    color:#cbfe1c;
+}
+.navbar-toggler{
+    border: 0;
+    color: white;
+    transition: 0.3s ease;
+
+}
+.navbar-toggler:hover{
+    color: #cbfe1c;
+}
+.navbar-toggler:focus{
+    border: 0;
+    box-shadow: none;
+}
+nav .btn-primary{
+    background-color: #cbfe1c;
+    color: black;
+    padding:8px 25px;
+    transition: 0.5s ease;
+    position: relative;
+    overflow: hidden;
+}
+nav .btn-primary::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    right:-100% ;
+    background:linear-gradient(120deg,transparent,rgba(255, 255, 255, 0.4) ,transparent,rgba(255, 255, 255, 0.4) ,transparent);
+    width: 100%;
+    height: 100%;
+    transition: 0.1s ease;
+    border-radius: 8px;
+
+}
+nav .btn-primary:hover{
+    background-color: #acdd1a;
+    color: black;
+    background-image:linear-gradient(120deg,transparent,rgba(255, 255, 255, 0.4) ,transparent,rgba(255, 255, 255, 0.4) ,transparent);
+}
+nav .btn-primary:hover:after{
+    right: 0;
+
+
+}
+.navbar>.container{
+    padding: 0;
+}
+/* ..........header sectio ........... */
+header{
+    background-image: linear-gradient(rgba(0,0,0,0.9)), url(../images/hero-bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+h1{
+    font-size: 60px;
+}
+header .btn-secondary{
+    background-color: #cbfe1c;
+    color: black;
+    padding: 20px 30px;
+}
+header .btn-secondary:hover{
+    background-color: #cbfe1c;
+    color: black;
+}
+.btn-outline-warning{
+    color: #cbfe1c;
+    border: #cbfe1c 2px solid;
+    padding: 18px 28px;
+    transition: 0.5s;
+}
+.btn-outline-warning:hover{
+    background-color:#cbfe1c ;
+    border: 0;
+    padding: 20px 30px;
+}
+header img{
+    height: 75%;
+    border: 3px solid transparent ;
+    border-radius: 10px;
+    background: linear-gradient(to left,#cbfe1c,#08df72) ;
+    
+}
+.fa-trophy{
+    color: #cbfe1c;
+}
+.fs-12{
+    font-size: 12px;
+    font-weight: 400;
+    color: #99a1af;
+}
+header .position-ab{
+    position: absolute;
+    left: 60px;
+    top: 68%;
+    background-color: #0b0e13;
+}
+
+/* ....ouer games section... */
+.ouer-games .container>div span.after,
+.what-we-do .container>div span,
+.ouer-team .container>div span.after
+,.contact-us .container>div span.after{
+    letter-spacing: 3px;
+}
+.ouer-games .container>div span.after::after,.what-we-do .container>div span::after ,
+.ouer-team .container>div span.after::after,
+.contact-us .container>div span.after::after{
+    content: "";
+    width: 70px;
+    height: 2px;
+    background-image: linear-gradient(to right, #cbfe1c ,black);
+    position: absolute;
+    top: 10px;
+    right: 25%;
+}
+.ouer-games .container>div span.after::before,
+.what-we-do .container>div span::before ,
+.ouer-team .container>div span.after::before,
+.contact-us .container>div span.after::before{
+    content: "";
+    width: 70px;
+    height: 2px;
+    background-image: linear-gradient(to left, #cbfe1c ,black);
+    position: absolute;
+    top: 10px;
+    left: 25%;
+}
+.ouer-games .container h2,.what-we-do .container h2{
+    font-size: 3rem;
+}
+
+.fa-gamepad,.fa-users, .fa-star,.fa-fire,.fa-rocket{
+    color: #cbfe1c;
+    font-size: 12px;
+}
+.bg{
+    background-color: rgba(0,0,0,0.9);
+    padding: 5px 10px;
+}
+.bg p{
+    font-size: 12px;
+}
+.cover{
+    background:linear-gradient(rgba(201, 254, 28, 0.1) 50%, rgba(201, 254, 28, 0.8));
+    /* padding-block: 45px; */
+    height: 0;
+    padding: 10px;
+    width: 0;
+    border: 3px solid  #cbfe1c;
+    margin-left: 22px;
+    opacity: 0;
+    transition:  0.5s ease;
+    transition-property: opacity;
+
+}
+.item1{
+    display: flex;
+    position: relative;
+}
+.item1 img{
+    transition: 0.5s ease;
+}
+.item1:hover img,.item2:hover img,.item3:hover img{
+    transform: scale(1.02);
+    border-radius: 60px;
+}
+.item1:hover .cover{
+    height: 100%;
+    width: 95%;
+    position: absolute;
+    top: 0;
+    left: -10px;
+    opacity: 1;
+}
+.item2{
+    display: flex;
+    overflow: hidden;
+    position: relative;
+}
+.item2:hover .cover{
+    height: 100%;
+    width: 95%;
+    position: absolute;
+    top: 0;
+    left: -13px;
+    opacity: 1;
+}
+.item3{
+    display: flex;
+    overflow: hidden;
+    position: relative;
+}
+.item3:hover .cover{
+    height: 100%;
+    width: 95%;
+    position: absolute;
+    top: 0;
+    left: -15px;
+    opacity: 1;
+}
+.carousel-indicators [data-bs-target]{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.carousel-control-prev-icon{
+    width: 50px;
+    height: 50px;
+}
+button.carousel-control-prev>.border 
+,button.carousel-control-next>span{
+    border: #cbfe1c ;
+}
+button.carousel-control-prev:hover 
+,button.carousel-control-next:hover {
+    color: #cbfe1c ;
+
+}
+
+.fs-48{
+    font-size: 48px;
+}
+main .ouer-games,main .what-we-do{
+    background-color: rgb(11,14,19);
+}
+/* ............what we do............ */
+.what-we-do .card{
+    background-color: rgba(26,26,26,0.9);
+    border: rgba(30,41,57,0.9) 1px solid;
+    transition: 0.3s ease;
+    position: relative;
+}
+.what-we-do .card::after{
+    content: "";
+    border-top: 10px solid #cbfe1c;
+    border-left: 10px solid #cbfe1c;
+    border-bottom: 10px solid transparent;
+    border-right: 10px solid transparent;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: 0.3s ease;
+}
+.what-we-do .card:hover::after{
+    opacity: 1;
+    top: 20px;
+    left: 20px;
+}
+.what-we-do .card::before{
+    content: "";
+    border-top: 10px solid transparent;
+    border-left: 10px solid transparent;
+    border-bottom: 10px solid #cbfe1c;
+    border-right: 10px solid #cbfe1c;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    opacity: 0;
+    transition: 0.3s ease;
+}
+.what-we-do .card:hover::before{
+    opacity: 1;
+    right: 20px;
+    bottom: 20px;
+}
+.what-we-do .card:hover{
+    border:1px solid #cbfe1c;
+}
+.what-we-do .card:hover i{
+    color: black;
+    background-color: #cbfe1c;
+}
+.what-we-do .card i{
+    background-color: rgb(30,41,57);
+    padding: 35px;
+    border-radius: 10px;
+    transition: 0.4s ease;
+
+}
+/* ....logo section ........... */
+main .logo{
+    background-image: radial-gradient(rgb(139,174,25) 5%,rgb(11,14,19) 70%);
+}
+main .logo .star-border{
+    margin: auto;
+    width: 40%;
+    height: 3px;
+    background:linear-gradient(to left,rgba(0,0,0,0.9) , #cbfe1c ,rgba(0,0,0,0.9) );
+    box-shadow: 0 0 10px   rgba(203,254,28,0.4) ;
+}
+main .logo .logo1{
+    flex-shrink: 0;
+    overflow: hidden;
+    width: max-content;
+    animation: mero 20s linear infinite ;
+}
+main .logo .logo1 img{
+    width: 3%;
+    margin-inline: 10px;
+}
+main .logo .logo2 img{
+    width: 3%;
+    margin-inline: 10px;
+}
+main .logo .logo2{
+    flex-shrink: 0;
+    overflow: hidden;
+    width: max-content;
+    animation: mera 20s linear infinite ;
+    
+}
+@keyframes mero{
+    0%{
+        transform: translate3d(0);
+
+    }
+    100%{
+        transform: translate3d(-20%,0,0);
+        
+    }
+}
+@keyframes mera{
+    0%{
+        transform: translate3d(-20%,0,0);
+
+    }
+    100%{
+        transform: translate3d(0);
+        
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ..... */
+main .ouer-team{
+    background-color: rgb(11,14,19);
+}
+.ouer-team .container .card1{
+    height: 350px;
+    overflow: hidden;
+    transition: 1s;
+    background-image:url(../images/avatar-1.png);
+    background-size: cover;
+    background-position: center;
+}
+.ouer-team .container .card1 h4,.ouer-team .container .card1 p,.ouer-team .container .card1 span{
+    z-index: 3;
+}
+.ouer-team .container .card1::after,
+.ouer-team .container .card2::after,
+.ouer-team .container .card3::after,
+.ouer-team .container .card4::after,
+.ouer-team .container .card5::after,
+.ouer-team .container .card6::after,
+.ouer-team .container .card7::after,
+.ouer-team .container .card8::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    backdrop-filter: grayscale(100%);
+    transform: translate(0);
+    transition: transform 1s;
+    z-index: 1;
+}
+.ouer-team .container .card1:hover::after,
+.ouer-team .container .card2:hover::after,
+.ouer-team .container .card3:hover::after
+,.ouer-team .container .card4:hover::after,
+.ouer-team .container .card5:hover::after,
+.ouer-team .container .card6:hover::after,
+.ouer-team .container .card7:hover::after,
+.ouer-team .container .card8:hover::after{
+    filter: grayscale(0);
+    transform: translatey(-100%);
+}
+
+.ouer-team .container .card1 span
+,.ouer-team .container .card2 span
+,.ouer-team .container .card3 span
+,.ouer-team .container .card4 span
+,.ouer-team .container .card5 span
+,.ouer-team .container .card6 span
+,.ouer-team .container .card7 span
+,.ouer-team .container .card8 span{
+    position: absolute;
+    bottom: 60px;
+    right: 5px;
+    transform: rotate(90deg);
+    letter-spacing: 0;
+    font-size: 18px;
+    color: white;
+
+}
+.ouer-team .container .card1:hover .color
+,.ouer-team .container .card2:hover .color
+,.ouer-team .container .card3:hover .color
+,.ouer-team .container .card4:hover .color
+,.ouer-team .container .card5:hover .color
+,.ouer-team .container .card6:hover .color
+,.ouer-team .container .card7:hover .color
+,.ouer-team .container .card8:hover .color{
+    color:#cbfe1c ;
+}
+.ouer-team .container .color{
+    color: white;
+}
+
+.fs-14{
+    font-size: 14px;
+}
+.ouer-team .container .card2{
+    height: 350px;
+    overflow: hidden;
+    transition: 1s;
+    background-image:url(../images/avatar-2.png);
+    background-size: cover;
+    background-position: center;
+}
+.ouer-team .container .card3{
+    height: 350px;
+    overflow: hidden;
+    transition: 1s;
+    background-image:url(../images/avatar-3.png);
+    background-size: cover;
+    background-position: center;
+}
+.ouer-team .container .card4{
+    height: 350px;
+    overflow: hidden;
+    transition: 1s;
+    background-image:url(../images/avatar-4.png);
+    background-size: cover;
+    background-position: center;
+}
+.ouer-team .container .card5{
+    height: 350px;
+    overflow: hidden;
+    transition: 1s;
+    background-image:url(../images/avatar-5.png);
+    background-size: cover;
+    background-position: center;
+}
+.ouer-team .container .card6{
+    height: 350px;
+    overflow: hidden;
+    transition: 1s;
+    background-image:url(../images/avatar-6.png);
+    background-size: cover;
+    background-position: center;
+}
+.ouer-team .container .card7{
+    height: 350px;
+    overflow: hidden;
+    transition: 1s;
+    background-image:url(../images/avatar-7.png);
+    background-size: cover;
+    background-position: center;
+}
+.ouer-team .container .card8{
+    height: 350px;
+    overflow: hidden;
+    transition: 1s;
+    background-image:url(../images/avatar-8.png);
+    background-size: cover;
+    background-position: center;
+}
+/* ......... */
+main .contact-us{
+    background-color: rgb(13,17,26);
+}
+.contact-us .container .content1{
+    background-color: rgba(30, 41, 57, 0.7);
+}
+.fa-location-dot,.fa-envelope,.fa-phone{
+    color: black;
+    padding:30px ;
+    border-radius: 50%;
+    background-color: #cbfe1c;
+    margin-right: 25px;
+}
+.contact-us .container .content2{
+    background-image: linear-gradient(to right , #cbfe1c 5%,#11df72);
+}
+.contact-us .container .content2 ul{
+    margin-left: -28px;
+}
+.contact-us .fa-discord,.contact-us .fa-x-twitter,.contact-us .fa-instagram,.contact-us .fa-youtube{
+    color:#cbfe1c;
+    padding: 25px ;
+    border-radius: 50%;
+    background-color: black;
+    margin-right: 25px;
+    transition: 0.5s ease;
+}
+.contact-us .container .content2 li a{
+    transition: 0.5s;
+}
+.contact-us .container .content2 li a:hover{
+    opacity: 0.8;
+    
+}
+
+.contact-us .container .content3{
+    background-color: rgba(30, 41, 57, 0.7);
+}
+main .contact-us .container .content3 .bg{
+    background-color: rgba(54,65,83,0.5);
+    color: #f1f1f1 ;
+    transition: 0.2s ease;
+}
+main .contact-us .container .content3 textarea .form-control{
+    color: #f1f1f1 ;
+}
+
+.contact-us .container .content3 .bg:focus{
+    border: #cbfe1c 2px solid ;
+    box-shadow:none  ;
+}
+.contact-us .container .content3 .form-check-input:focus{
+    box-shadow: none;
+    border: #cbfe1c 2px solid;
+}
+.fs-18{
+    font-size: 18px;
+}
+.contact-us .container .content3 .bg-color{
+    background-color: #cbfe1c;
+}
+.contact-us .container .content3 .text1{
+    border-top:1px solid rgb(54,65,83) ;
+}
+
+/* .......... */
+.footer .hover{
+    transition: 0.4s ease;
+}
+.footer .hover:hover{
+    color: #cbfe1c;
+}
+.footer .end{
+    border-top:1px solid rgb(54,65,83) ;
+}
